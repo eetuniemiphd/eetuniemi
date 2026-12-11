@@ -34,6 +34,7 @@
 
 [Kokonaisarkkitehtuuri](https://github.com/eetuniemiphd/kokonaisarkkitehtuuri)  
 [Enterprise architecture](https://github.com/eetuniemiphd/enterprisearchitecture)
+[Ilmiöt – Riippumatonta analyysiä ja seurantaa / Independent Analysis and Monitoring](https://github.com/eetuniemiphd/ilmiot)
 
 ## 📜 License
 
