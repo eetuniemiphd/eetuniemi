@@ -43,4 +43,4 @@ Tämän repon sisältö on lisensoitu lisensoitu [Creative Commons BY-NC 4.0](ht
 This repository is licensed under [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see also LICENSE file). You can share and adapt the material for non-commercial purposes, with attribution.
 
 ---
-© Eetu Niemi 2025
+© Eetu Niemi 2026
