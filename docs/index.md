@@ -34,7 +34,7 @@ description: >-
 - ✍️ [Medium](https://medium.com/@eetuniemi)  
 - 📚 [Gumroad (independent publishing)](https://store.eetuniemi.net)  
 - 🖇️ [About.me](https://about.me/eetuniemi)
-- 📰 [Ilmiöt – riippumaton julkaisu (FI)](https://ilmiot.eetuniemi.fi/)  
+- 🔎 [Ilmiöt – Independent Analysis and Monitoring (FI)](https://ilmiot.eetuniemi.fi/)  
 - 📘 [Enterprise Architecture: Your Guide to Organizational Transformation](https://enterprisearchitectureguide.com)  
 - 📙 [Kokonaisarkkitehtuuri – Oppaasi organisaation muutosmatkalla (book, FI)](https://kokonaisarkkitehtuuri.com)
 - 📗 [The Senior Expert Career Playbook: How to Build Visibility, Influence, Sustainability, and Fair Compensation Without Becoming a Manager (book, EN)](https://store.eetuniemi.net/l/senior-expert-playbook)
